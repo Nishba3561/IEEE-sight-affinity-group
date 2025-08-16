@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SIGHT Affinity Group - IEEE SB CEK</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Poppins', sans-serif; }
+    html { scroll-behavior: smooth; }
+  </style>
+  
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+ <!-- Navbar -->
+  <nav class="bg-white text-blue-900 fixed w-full z-50 shadow">
+    <div class=" flex justify-between items-center h-16">
+      
+      <!-- Left: Logo + Text -->
+      <div class="flex items-center space-x-3">
+        <a href="#home" class="flex items-center space-x-2">
+          <img src="logo.jpg" alt="IEEE SIGHT Logo" class="h-49 w-28 object-contain">
+         
+        </a>
+      </div>
+
+
+
+      <!-- Right: Menu -->
+      <ul class="hidden md:flex space-x-6">
+        <li><a href="#home" class="hover:text-yellow-400">Home</a></li>
+        <li><a href="#about" class="hover:text-yellow-400">About</a></li>
+        <li><a href="#execcom" class="hover:text-yellow-400">Execom Members</a></li>
+        <li><a href="#activities" class="hover:text-yellow-400">Activities</a></li>
+        <li><a href="#achievements" class="hover:text-yellow-400">Achievements</a></li>
+        <li><a href="#contact" class="hover:text-yellow-400">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+<!-- Hero Section with Video Background -->
+<section id="home" class="h-screen relative flex items-center justify-center overflow-hidden">
+  
+  <!-- Video Background -->
+  <video autoplay loop muted playsinline class="absolute inset-0 w-full h-full object-cover">
+    <source src="hero-bg.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+  
+  <!-- Gradient Overlay -->
+  <div class="absolute inset-0 bg-gradient-to-b from-transparent via-black/40 to-black/80"></div>
+  
+  <!-- Text Content -->
+  <div class="relative text-center px-4 animate-fadeInUp">
+    <h2 class="text-4xl md:text-6xl font-extrabold mb-6 text-white tracking-wide">
+      <span class="text-blue-400">SIGHT</span> Affinity Group
+    </h2>
+  <!-- Hero Text -->
+<p class="text-xl md:text-3xl font-semibold text-gray-100 max-w-3xl mx-auto tracking-wide">
+  Humanitarian Technology for a
+  <span class="text-yellow-300 font-bold glow-text" id="typed-role"></span>
+</p>
+
+<!-- Background Overlay (lighter than before) -->
+
+
+<!-- Typed.js -->
+<script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+<script>
+  new Typed('#typed-role', {
+    strings: ['Better World', 'Sustainable Future', 'More Inclusive Society'],
+    typeSpeed: 55,
+    backSpeed: 35,
+    backDelay: 1400,
+    loop: true,
+    smartBackspace: true
+  });
+</script>
+
+<!-- Extra Glow Styling -->
+<style>
+  .glow-text {
+    text-shadow: 0 0 10px rgba(255, 215, 0, 0.8),
+                 0 0 20px rgba(255, 215, 0, 0.6);
+  }
+</style>
+  </div>
+</section>
+
+<!-- Animation Styles -->
+<style>
+@keyframes fadeInUp {
+  0% { opacity: 0; transform: translateY(30px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+.animate-fadeInUp {
+  animation: fadeInUp 1.2s ease-out forwards;
+}
+</style>
+  <!-- About Section -->
+  <section id="about" class="py-20 bg-white text-black">
+    <h2 class="text-4xl font-bold text-center mb-12 text-black tracking-wider">About Us</h2>
+
+    <div class="max-w-6xl mx-auto space-y-12">
+      
+      <!-- Row 1 -->
+      <div class="grid md:grid-cols-2 gap-8 items-center">
+        <!-- Text -->
+        <p class="text-lg leading-relaxed text-black tracking-wide">
+          The <span class="font-semibold text-blue-400">IEEE SIGHT Affinity Group</span> is dedicated 
+          to using technology for the betterment of humanity. Our vision is to empower volunteers 
+          and students to design innovative projects that directly impact underserved communities 
+          across the globe.
+        </p>
+        <!-- Image -->
+        <img src="photo.jpg" alt="Humanitarian Tech" 
+             class="w-full h-64 object-cover rounded-lg shadow-lg">
+      </div>
+
+      <!-- Row 2 -->
+      <div class="grid md:grid-cols-2 gap-8 items-center">
+        <!-- Text -->
+        <p class="text-lg leading-relaxed text-black tracking-wide">
+          As part of the <span class="font-semibold text-yellow-400">IEEE Humanitarian Technology movement</span>, 
+          we align with the United Nations’ Sustainable Development Goals, 
+          promoting sustainable, inclusive, and impactful solutions for a better world.
+        </p>
+        <!-- Image -->
+        <img src="solar.webp" alt="Global Impact" 
+             class="w-full h-64 object-cover rounded-lg shadow-lg">
+      </div>
+
+    </div>
+  </section>
+  <!-- Execcom Members -->
+  <section id="execcom" class="py-20  bg-white text-black">
+    <h2 class="text-4xl font-bold text-center mb-12 text-black tracking-wider">Execom Members</h2>
+    
+    <!-- Slider Container -->
+    <div class="swiper max-w-6xl mx-auto">
+      <div class="swiper-wrapper">
+        
+        <!-- Member 1 -->
+        <div class="swiper-slide bg-white rounded-lg shadow-lg p-6 text-center text-black">
+          <img src="images/member1.jpg" alt="Member" class="w-24 h-24 mx-auto rounded-full mb-4 border-2 border-blue-400">
+          <h3 class="font-semibold text-lg">John Doe</h3>
+          <p class="text-sm text-black">Chair</p>
+          <p class="text-xs mt-2">johndoe@email.com</p>
+        </div>
+
+        <!-- Member 2 -->
+        <div class="swiper-slide bg-white rounded-lg shadow-lg p-6 text-center text-black">
+          <img src="images/member2.jpg" alt="Member" class="w-24 h-24 mx-auto rounded-full mb-4 border-2 border-blue-400">
+          <h3 class="font-semibold text-lg">Jane Smith</h3>
+          <p class="text-sm text-black">Vice-Chair</p>
+          <p class="text-xs mt-2">janesmith@email.com</p>
+        </div>
+
+        <!-- Member 3 -->
+        <div class="swiper-slide bg-white rounded-lg shadow-lg p-6 text-center text-black">
+          <img src="images/member3.jpg" alt="Member" class="w-24 h-24 mx-auto rounded-full mb-4 border-2 border-blue-400">
+          <h3 class="font-semibold text-lg">Alex Johnson</h3>
+          <p class="text-sm text-black">Secretary</p>
+          <p class="text-xs mt-2">alexjohnson@email.com</p>
+        </div>
+
+        <!-- Member 4 -->
+        <div class="swiper-slide bg-white rounded-lg shadow-lg p-6 text-center text-black">
+          <img src="images/member4.jpg" alt="Member" class="w-24 h-24 mx-auto rounded-full mb-4 border-2 border-blue-400">
+          <h3 class="font-semibold text-lg">Emily Brown</h3>
+          <p class="text-sm text-black">Treasurer</p>
+          <p class="text-xs mt-2">emilybrown@email.com</p>
+        </div>
+
+        <!-- Member 5 -->
+        <div class="swiper-slide bg-white rounded-lg shadow-lg p-6 text-center text-black">
+          <img src="images/member5.jpg" alt="Member" class="w-24 h-24 mx-auto rounded-full mb-4 border-2 border-blue-400">
+          <h3 class="font-semibold text-lg">Michael Lee</h3>
+          <p class="text-sm text-black">Event Coordinator</p>
+          <p class="text-xs mt-2">michaellee@email.com</p>
+        </div>
+
+      </div>
+
+      <!-- Slider Controls -->
+      <div class="flex justify-between items-center mt-8 text-black">
+        <div class="swiper-button-prev cursor-pointer hover:text-blue-400"></div>
+        <div class="swiper-button-next cursor-pointer hover:text-blue-400"></div>
+      </div>
+      <div class="swiper-pagination mt-4"></div>
+    </div>
+
+    <!-- SwiperJS CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- Slider Script -->
+    <script>
+      var swiper = new Swiper('.swiper', {
+        slidesPerView: 3,
+        spaceBetween: 30,
+        loop: true,
+        navigation: {
+          nextEl: '.swiper-button-next',
+          prevEl: '.swiper-button-prev',
+        },
+        pagination: {
+          el: '.swiper-pagination',
+          clickable: true,
+        },
+        breakpoints: {
+          0: { slidesPerView: 1 },
+          768: { slidesPerView: 2 },
+          1024: { slidesPerView: 3 }
+        }
+      });
+    </script>
+  </section>
+
+<!-- Activities -->
+  <section id="activities" class="py-20 px-6 bg-white text-black">
+    <h2 class="text-4xl font-bold text-center mb-12 text-black tracking-wider">Our Activities</h2>
+    
+    <div class="grid md:grid-cols-3 gap-10 max-w-7xl mx-auto">
+      
+      <!-- Activity 1 -->
+       
+      <div class="bg-white shadow-lg rounded-lg overflow-hidden transform hover:scale-105 transition duration-500"
+           data-aos="fade-up" data-aos-delay="100">
+        <img src="p1.webp" alt="Tech Workshop" class="w-full h-56 object-cover">
+        <div class="p-6 text-black">
+          <h3 class="font-semibold text-xl">Tech for Good Workshop</h3>
+          <p class="text-sm text-black mt-2">Hands-on session on humanitarian technology.</p>
+          <p class="mt-2 text-xs font-semibold text-green-400">Upcoming</p>
+        </div>
+      </div>
+
+      <!-- Activity 2 -->
+      <div class="bg-white shadow-lg rounded-lg overflow-hidden transform hover:scale-105 transition duration-500"
+           data-aos="fade-up" data-aos-delay="200">
+        <img src="p2.avif" alt="Solar Project" class="w-full h-56 object-cover">
+        <div class="p-6 text-black">
+          <h3 class="font-semibold text-xl">Solar Solutions Project</h3>
+          <p class="text-sm text-black mt-2">Implemented solar-powered lights in rural areas.</p>
+          <p class="mt-2 text-xs font-semibold text-blue-400">Past</p>
+        </div>
+      </div>
+
+      <!-- Activity 3 -->
+      <div class="bg-white shadow-lg rounded-lg overflow-hidden transform hover:scale-105 transition duration-500"
+           data-aos="fade-up" data-aos-delay="300">
+        <img src="p3.jpeg" alt="Community Hackathon" class="w-full h-56 object-cover">
+        <div class="p-6 text-black">
+          <h3 class="font-semibold text-xl">Humanitarian Hackathon</h3>
+          <p class="text-sm text-black mt-2">Students collaborated to solve real-world issues.</p>
+          <p class="mt-2 text-xs font-semibold text-yellow-400">Completed</p>
+        </div>
+      </div>
+
+      <!-- Activity 4 -->
+      <div class="bg-white shadow-lg rounded-lg overflow-hidden transform hover:scale-105 transition duration-500"
+           data-aos="fade-up" data-aos-delay="400">
+        <img src="p4.jpg" alt="Medical Camp" class="w-full h-56 object-cover">
+        <div class="p-6 text-black">
+          <h3 class="font-semibold text-xl">Medical Awareness Camp</h3>
+          <p class="text-sm text-black mt-2">Organized health checkups & digital awareness.</p>
+          <p class="mt-2 text-xs font-semibold text-green-400">Ongoing</p>
+        </div>
+      </div>
+
+      <!-- Activity 5 -->
+      <div class="bg-white shadow-lg rounded-lg overflow-hidden transform hover:scale-105 transition duration-500"
+           data-aos="fade-up" data-aos-delay="500">
+        <img src="p5.webp" alt="STEM Outreach" class="w-full h-56 object-cover">
+        <div class="p-6 text-black">
+          <h3 class="font-semibold text-xl">STEM Outreach Program</h3>
+          <p class="text-sm text-black mt-2">Inspired school students with hands-on robotics.</p>
+          <p class="mt-2 text-xs font-semibold text-blue-400">Past</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init({
+        duration: 1000,  // animation duration
+        once: true       // animate only once on scroll
+      });
+    </script>
+  </section>
+  
+<!-- Impact Section -->
+<section id="impact" class="py-20 bg-white text-black">
+  <div class="max-w-6xl mx-auto px-6 md:px-12 grid md:grid-cols-3 gap-10 text-center">
+    <div class="bg-white/5 backdrop-blur-xl border border-white/10 rounded-2xl p-10" data-aos="zoom-in">
+      <h3 class="text-5xl font-extrabold text-yellow-400 counter" data-target="25">0</h3>
+      <p class="font-semibold black">Projects Completed</p>
+    </div>
+    <div class="bg-white/5 backdrop-blur-xl border border-white/10 rounded-2xl p-10" data-aos="zoom-in" data-aos-delay="100">
+      <h3 class="text-5xl font-extrabold text-blue-400 counter" data-target="120">0</h3>
+      <p class="font-semibold black">Active Volunteers</p>
+    </div>
+    <div class="bg-white/5 backdrop-blur-xl border border-white/10 rounded-2xl p-10" data-aos="zoom-in" data-aos-delay="200">
+      <h3 class="text-5xl font-extrabold text-green-400 counter" data-target="18">0</h3>
+      <p class="font-semibold text-black">Communities Impacted</p>
+    </div>
+  </div>
+</section>
+
+<script>
+  // Counter on view
+  const counters = document.querySelectorAll('.counter');
+  const io = new IntersectionObserver((entries, obs) => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      const el = entry.target;
+      const target = +el.getAttribute('data-target');
+      let cur = 0;
+      const step = Math.ceil(target / 80);
+      const tick = () => {
+        cur += step;
+        if (cur >= target) { el.textContent = target; return; }
+        el.textContent = cur;
+        requestAnimationFrame(tick);
+      };
+      tick();
+      obs.unobserve(el);
+    });
+  }, { threshold: 0.4 });
+  counters.forEach(c => io.observe(c));
+</script>
+  <!-- Achievements Section -->
+<section id="achievements" class="py-20 bg-white text-black">
+  <div class="max-w-6xl mx-auto px-6 md:px-12 text-center">
+    <h2 class="text-4xl font-bold mb-12 tracking-wider">Our Achievements</h2>
+
+    <!-- Swiper Container -->
+    <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+
+        <!-- Achievement 1 -->
+         <div class="bg-white/5 backdrop-blur-xl border border-white/10 rounded-2xl shadow-lg 
+            hover:border-yellow-400/60 hover:shadow-[0_0_25px_#facc1555] transition">
+  <!-- card content -->
+</div>
+        <div class="swiper-slide bg-white p-8 rounded-2xl shadow-lg">
+          <h3 class="text-xl font-semibold mb-4 text-yellow-400">Best Humanitarian Project Award</h3>
+          <p class="text-black tracking-wide">
+            Recognized for our Solar Solutions Project that brought light to rural communities.
+          </p>
+        </div>
+
+        <!-- Achievement 2 -->
+        <div class="swiper-slide bg-white p-8 rounded-2xl shadow-lg">
+          <h3 class="text-xl font-semibold mb-4 text-blue-400">National Hackathon Winners</h3>
+          <p class="text-black tracking-wide">
+            Secured 1st place in a national-level hackathon for our AI-based flood monitoring system.
+          </p>
+        </div>
+
+        <!-- Achievement 3 -->
+        <div class="swiper-slide bg-white p-8 rounded-2xl shadow-lg">
+          <h3 class="text-xl font-semibold mb-4 text-green-400">Community Impact Recognition</h3>
+          <p class="text-black tracking-wide">
+            Awarded by IEEE for outreach activities that inspired 1000+ school students in STEM.
+          </p>
+        </div>
+
+        <!-- Achievement 4 -->
+        <div class="swiper-slide bg-white p-8 rounded-2xl shadow-lg">
+          <h3 class="text-xl font-semibold mb-4 text-pink-400">Innovation Excellence</h3>
+          <p class="text-black tracking-wide">
+            Recognized for innovative prototypes addressing UN Sustainable Development Goals.
+          </p>
+        </div>
+
+        <!-- Achievement 5 -->
+        <div class="swiper-slide bg-white p-8 rounded-2xl shadow-lg">
+          <h3 class="text-xl font-semibold mb-4 text-red-400">Outstanding Volunteer Award</h3>
+          <p class="text-black tracking-wide">
+            Our team members received recognition for exceptional humanitarian volunteering.
+          </p>
+        </div>
+
+        <!-- Achievement 6 -->
+        <div class="swiper-slide bg-white p-8 rounded-2xl shadow-lg">
+          <h3 class="text-xl font-semibold mb-4 text-purple-400">Global Recognition</h3>
+          <p class="text-black tracking-wide">
+            Featured in IEEE global newsletter for impactful community-driven projects.
+          </p>
+        </div>
+
+      </div>
+
+      <!-- Swiper Pagination + Navigation -->
+      <div class="swiper-pagination mt-6"></div>
+    </div>
+  </div>
+</section>
+
+<!-- SwiperJS CDN -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css" />
+<script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
+
+<!-- Swiper Init Script -->
+<script>
+  var swiper = new Swiper(".mySwiper", {
+    loop: true,
+    autoplay: {
+      delay: 3500,
+      disableOnInteraction: false,
+    },
+    pagination: {
+      el: ".swiper-pagination",
+      clickable: true,
+    },
+    slidesPerView: 1,
+    spaceBetween: 20,
+    breakpoints: {
+      768: {
+        slidesPerView: 2,
+      },
+      1024: {
+        slidesPerView: 3,
+      },
+    },
+  });
+</script>
+<section id="testimonials" class="py-20 bg-white text-black">
+  <div class="max-w-6xl mx-auto px-6 md:px-12 text-center">
+    <h2 class="text-4xl font-bold mb-12 tracking-wider" data-aos="fade-up">What People Say</h2>
+
+    <div class="swiper testimonialsSwiper" data-aos="fade-up">
+      <div class="swiper-wrapper">
+
+        <div class="swiper-slide">
+          <div class="bg-white/5 backdrop-blur-xl border border-white/10 rounded-2xl p-8 max-w-xl mx-auto">
+            <p class="text-black italic">“SIGHT projects helped our village with reliable lighting.”</p>
+            <div class="mt-4 font-semibold text-yellow-300">Community Leader, Kollam</div>
+          </div>
+        </div>
+
+        <div class="swiper-slide">
+          <div class="bg-white/5 backdrop-blur-xl border border-white/10 rounded-2xl p-8 max-w-xl mx-auto">
+            <p class="text-black italic">“Great hands-on experience for students to build for good.”</p>
+            <div class="mt-4 font-semibold text-blue-300">Faculty Advisor</div>
+          </div>
+        </div>
+
+        <div class="swiper-slide">
+          <div class="bg-white/5 backdrop-blur-xl border border-white/10 rounded-2xl p-8 max-w-xl mx-auto">
+            <p class="text-black italic">“The hackathon sparked ideas that became real solutions.”</p>
+            <div class="mt-4 font-semibold text-green-300">Participant</div>
+          </div>
+        </div>
+
+      </div>
+      <div class="swiper-pagination mt-6"></div>
+    </div>
+  </div>
+</section>
+
+<!-- Swiper (already on page; keep once) -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script>
+  new Swiper('.testimonialsSwiper', {
+    loop: true,
+    autoplay: { delay: 4000, disableOnInteraction: false },
+    pagination: { el: '.swiper-pagination', clickable: true },
+    slidesPerView: 1,
+    spaceBetween: 24
+  });
+</script>
+<!-- Contact Us Section -->
+<section id="contact" class="py-20 bg-white text-black">
+  <div class="max-w-6xl mx-auto px-6 md:px-12">
+    <h2 class="text-4xl font-bold text-center mb-12 tracking-wider">Contact Us</h2>
+
+    <div class="grid md:grid-cols-2 gap-12">
+      
+      <!-- Contact Form -->
+      <div class="bg-white p-8 rounded-2xl shadow-lg">
+        <h3 class="text-2xl font-semibold mb-6">Get in Touch</h3>
+        <form class="space-y-5">
+          <input type="text" placeholder="Your Name" class="w-full p-3 rounded-lg bg-gray-800 text-white border border-gray-700 focus:outline-none focus:border-yellow-400">
+          <input type="email" placeholder="Your Email" class="w-full p-3 rounded-lg bg-gray-800 text-white border border-gray-700 focus:outline-none focus:border-yellow-400">
+          <textarea rows="5" placeholder="Your Message" class="w-full p-3 rounded-lg bg-gray-800 text-white border border-gray-700 focus:outline-none focus:border-yellow-400"></textarea>
+          <button type="submit" class="w-full bg-yellow-400 text-black font-semibold py-3 rounded-lg hover:bg-yellow-500 transition">Send Message</button>
+        </form>
+      </div>
+
+      <!-- Contact Us Section -->
+<section id="contact" class="py-20 bg-white text-gray-900">
+  <div class="max-w-4xl mx-auto px-6 md:px-12 text-center">
+    
+    <h2 class="text-4xl font-bold mb-10 tracking-wide">Contact Details</h2>
+
+    <div class="space-y-6 text-lg">
+      <div class="flex items-center justify-center space-x-3">
+        <span class="text-blue-600 text-xl">📍</span>
+        <p>123 Innovation Street, City, Country</p>
+      </div>
+
+      <div class="flex items-center justify-center space-x-3">
+        <span class="text-blue-600 text-xl">📧</span>
+        <p>ieeechapter@example.com</p>
+      </div>
+
+      <div class="flex items-center justify-center space-x-3">
+        <span class="text-blue-600 text-xl">📞</span>
+        <p>+91 98765 43210</p>
+      </div>
+
+    
+    </div>
+  </div>
+</section>
+  
+</body>
+</html>
